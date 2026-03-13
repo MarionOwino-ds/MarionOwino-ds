@@ -40,11 +40,6 @@
 
 ---
 
-## 🚀 Projects
-| Project | Tech | Link |
-|---------|------|------|
-| Pet Store App | Flutter + PHP | [View on GitHub](https://github.com/MarionOwino-ds) |
-| *(Coming soon!)* | - | - |
 
 ---
 
